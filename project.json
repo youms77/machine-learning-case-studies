@@ -1,0 +1,56 @@
+{
+  "id": "machine-learning-case-studies",
+  "type": "academic",
+  "title": {
+    "fr": "Études de cas en machine learning avancé",
+    "en": "Case studies in advanced machine learning"
+  },
+  "summary": {
+    "fr": "Quatre études : rentabilité des films, survie de patients, paniers d'achat et genres musicaux.",
+    "en": "Four studies: film profitability, patient survival, shopping baskets and music genres."
+  },
+  "description": {
+    "fr": [
+      "Cet ensemble de quatre notebooks applique des méthodes d'apprentissage automatique et d'analyse de survie à des données de cinéma, de santé, de commerce et de musique. Chaque étude présente les données, la méthode, les résultats et leurs limites.",
+      "Films : la moitié des films américains rapportent moins de 1,20 $ par dollar de budget. Survie : le risque de décès est multiplié par 1,90 quand la bilirubine double, et l'essai ne montre pas d'effet de la D-pénicillamine. Paniers : les règles d'association retrouvent 22,0 % des produits retirés dans une boutique de cadeaux, contre 3,6 % pour les meilleures ventes. Musique : le SVM classe correctement 55,9 % des morceaux en sept genres, contre 20,0 % pour la référence naïve."
+    ],
+    "en": [
+      "This set of four notebooks applies machine learning and survival analysis to data from cinema, health, retail and music. Each study presents the data, the method, the results and their limits.",
+      "Films: half of the American films earn less than $1.20 per dollar of budget. Survival: the risk of death is multiplied by 1.90 when bilirubin doubles, and the trial does not show an effect of D-penicillamine. Baskets: association rules find 22.0% of the products removed from the baskets of a gift shop, against 3.6% for the best sellers. Music: the SVM classifies 55.9% of the tracks correctly into seven genres, against 20.0% for the naive baseline."
+    ]
+  },
+  "features": {
+    "fr": [
+      "Rentabilité et recommandation de films (4 776 films)",
+      "Survie de patients atteints de cirrhose biliaire primitive (312 patients)",
+      "Analyse de paniers d'achat et recommandation de produits (7 501 paniers et 3 127 factures)",
+      "Classification de genres musicaux à partir de mesures du son (40 495 morceaux)"
+    ],
+    "en": [
+      "Profitability and recommendation of films (4,776 films)",
+      "Survival of patients with primary biliary cirrhosis (312 patients)",
+      "Market basket analysis and product recommendation (7,501 baskets and 3,127 invoices)",
+      "Classification of music genres from sound measurements (40,495 tracks)"
+    ]
+  },
+  "methods": ["Cox", "Association rules", "LDA", "SVM"],
+  "tools": ["Python", "Jupyter"],
+  "date": "2026",
+  "authors": ["YOUMBI BILLONG Joël"],
+  "role": {
+    "fr": "Notebooks élaborés à partir des projets de Machine Learning II de la promotion.",
+    "en": "Notebooks built from the Machine Learning II projects of the class."
+  },
+  "languages": {
+    "report": ["fr"],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/machine-learning-case-studies",
+    "demo": "https://youms77.github.io/machine-learning-case-studies/",
+    "report_fr": null,
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
